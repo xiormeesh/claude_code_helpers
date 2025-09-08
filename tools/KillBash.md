@@ -1,0 +1,1 @@
+<br/>- Kills a running background bash shell by its ID<br/>- Takes a shell_id parameter identifying the shell to kill<br/>- Returns a success or failure status <br/>- Use this tool when you need to terminate a long-running shell<br/>- Shell IDs can be found using the /bashes command<br/>
